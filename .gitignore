@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Build & TypeScript incremental cache
+dist/
+*.tsbuildinfo
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs & OS artifacts
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Coverage & Test artifacts
+coverage/
+
